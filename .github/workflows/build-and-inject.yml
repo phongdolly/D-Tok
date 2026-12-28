@@ -412,14 +412,21 @@ jobs:
           echo "RELEASE_TAG=$TAG" >> "$GITHUB_ENV"
           echo "RELEASE_NAME=$NAME" >> "$GITHUB_ENV"
 
-      - name: Create release with .deb assets and links
+      - name: Collect release assets
+        if: ${{ (inputs.ipa_upload_host != 'none' || inputs.deb_upload_host != 'none') && inputs.create_release }}
+        run: |
+          mkdir -p release-assets
+          cp download_links.txt release-assets/
+          cp artifacts/final/*.deb release-assets/ 2>/dev/null || true
+          cp D-Tok-*.ipa release-assets/ 2>/dev/null || true
+          ls -la release-assets
+
+      - name: Create release with .deb, .ipa assets and links
         if: ${{ (inputs.ipa_upload_host != 'none' || inputs.deb_upload_host != 'none') && inputs.create_release }}
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ env.RELEASE_TAG }}
           name: ${{ env.RELEASE_NAME }}
-          files: |
-            download_links.txt
-            artifacts/final/*.deb
+          files: release-assets/*
           draft: false
           prerelease: false
