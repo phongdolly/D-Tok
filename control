@@ -1,0 +1,9 @@
+Package: com.phongdolly.dtok
+Name: D-Tok
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: D-Tok - a TikTok tweak
+Maintainer: phongdolly
+Author: phongdolly
+Section: Tweaks
+Depends: mobilesubstrate

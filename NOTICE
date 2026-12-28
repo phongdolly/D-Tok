@@ -1,0 +1,19 @@
+D-Tok
+=====
+
+D-Tok is a modified version of the Infinitok project
+(https://github.com/SideloadLabs/Infinitok-public), which is licensed under the
+GNU General Public License, version 3 (see LICENSE).
+
+Modifications for D-Tok were made on 2026-12-28 by phongdolly: the tweak was
+rebranded (name, bundle, preference domain and identifiers), the package
+metadata was updated, and the settings/appearance references were adapted.
+
+Third-party components keep their own copyright notices:
+- JGProgressHUD (c) 2014-2015 Jonas Gessner (MIT)
+- BHDownload / BHIManager / BHMultipleDownload (c) 1442 BandarHelal
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.

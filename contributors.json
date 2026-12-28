@@ -1,0 +1,13 @@
+[
+    {
+        "title": "Development",
+        "shuffled": false,
+        "contributors": [
+            {
+                "usernames": ["phongdolly"],
+                "displayName": "phongdolly",
+                "roles": ["Maintainer", "Developer"]
+            }
+        ]
+    }
+]
